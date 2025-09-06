@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shopping Cart</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+    }
+    table {
+      width: 100%;
+      margin-bottom: 20px;
+    }
+    th, td {
+      padding: 12px;
+      border-bottom: 1px solid #cecdcd;
+      text-align: left;
+    }
+    th {
+      font-weight: bold;
+    }
+    .product-box {
+      background: orange;
+      color: black;
+      font-weight: bold;
+      padding: 10px;
+      border-radius: 6px;
+      display: inline-block;
+    }
+    .totals {
+      text-align: right;
+      margin-top: 20px;
+    }
+    .totals p {
+      margin: 4px 0 4px 850px;
+      
+    }
+    .warning {
+      text-align: center;
+      font-weight: bold;
+      color: red;
+      margin: 20px 0;
+    }
+    .buttons {
+      text-align: center;
+      margin-top: 20px;
+    }
+    .btn {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      margin: 0 10px;
+    }
+    .btn-orange {
+      background: orange;
+      color: black;
+      font-weight: bold;
+    }
+    .btn-grey {
+      background: grey;
+      color: white;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Product</th>
+        <th>Qty</th>
+        <th>Unit Price</th>
+        <th>Tax</th>
+        <th>Price</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+          <div class="product-box">
+            SKU: KSN0054 <br>
+            SN (SN 54)
+          </div>
+        </td>
+        <td>2</td>
+        <td>Rs.65.00</td>
+        <td>18%</td>
+        <td>Rs.130.00</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="totals">
+    <p>Sub Total: Rs.130.00</p>
+    <p>Total Tax: Rs.23.40</p>
+    <p><strong>Total: Rs.153.40</strong></p>
+  </div>
+
+  <div class="warning">
+    TO CHECKOUT PLEASE ADD MINIMUM 100 ITEMS TO THE CART
+  </div>
+
+  <div class="buttons">
+    <button class="btn btn-orange">Continue Shopping</button>
+    <button class="btn btn-grey">Checkout</button>
+  </div>
+  </body>
+</html>
